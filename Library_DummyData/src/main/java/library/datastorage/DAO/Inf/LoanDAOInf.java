@@ -24,7 +24,7 @@
  *
  */
 
-package library.datastorage;
+package library.datastorage.DAO.Inf;
 
 import library.domain.Loan;
 
@@ -36,7 +36,7 @@ public interface LoanDAOInf
 	/**
 	 * View the details of all the loans.
 	 */
-     List<Loan> details();
+     List<Loan> findDetails();
 
 	/**
 	 * View the details of the loan.
@@ -45,7 +45,7 @@ public interface LoanDAOInf
 	 * @param memberID	The member ID of the reservation.
 	 * @param copyID	The ID of the copy.
 	 */
-	Loan details(Timestamp loanDate, int memberID, int copyID);
+	Loan findDetails(Timestamp loanDate, int memberID, int copyID);
 
 	/**
 	 * Creates a new loan.
